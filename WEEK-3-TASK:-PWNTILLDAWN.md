@@ -31,6 +31,24 @@ STEP 2: SCANNING
 STEP 3: GAINING ACCESS
 
 
+<img width="786" height="275" alt="image" src="https://github.com/user-attachments/assets/e88ce71f-f2fe-4027-a3e5-ee86677a0a4f" />
+
+
+
+<img width="792" height="332" alt="image" src="https://github.com/user-attachments/assets/157428e7-97b0-4db2-a588-257e56fcb585" />
+
+
+
+<img width="817" height="246" alt="image" src="https://github.com/user-attachments/assets/97abf9a0-f5b4-4393-a1b2-28685029d6d5" />
+
+
+
+<img width="773" height="90" alt="image" src="https://github.com/user-attachments/assets/3f09f9e3-9e2a-4e8a-be2d-445bf7d013ee" />
+
+
+
+STEP 4: MAINTAINING ACCESS
+
 
 
 
