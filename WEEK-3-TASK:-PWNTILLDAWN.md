@@ -50,6 +50,22 @@ STEP 3: GAINING ACCESS
 STEP 4: MAINTAINING ACCESS
 
 
+<img width="771" height="106" alt="image" src="https://github.com/user-attachments/assets/217dbb0d-ba5c-4ef4-bc16-aae0753b868a" />
+
+
+<img width="777" height="86" alt="image" src="https://github.com/user-attachments/assets/4ffe724d-bcda-4e55-9aec-42d91fbb4842" />
+
+
+
+STEP 5 : PRIVILEGE ESCALATION
+
+<img width="773" height="226" alt="image" src="https://github.com/user-attachments/assets/c828dec6-cbd4-4637-a9bc-15169d8470f0" />
+
+
+<img width="770" height="291" alt="image" src="https://github.com/user-attachments/assets/8e50d646-5874-425f-920c-993cd32c475d" />
+
+
+<img width="776" height="113" alt="image" src="https://github.com/user-attachments/assets/416ece66-f134-4c86-9245-0d6d5c961556" />
 
 
 
