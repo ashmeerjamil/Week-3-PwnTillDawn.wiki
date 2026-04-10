@@ -3,6 +3,9 @@ STEP 1: RECONNAISSANCE
 
 <img width="710" height="392" alt="image" src="https://github.com/user-attachments/assets/d5c7e24a-9910-4f27-96db-fee9164edb94" />
 
+The command “nmap -sn 10.150.150.0/24” was used to perform a “-sn” "Ping Scan" across the network range.
+
+
 
 <img width="778" height="306" alt="image" src="https://github.com/user-attachments/assets/fb42e8a7-ce8e-464c-b03d-166ad76079dc" />
 
@@ -13,11 +16,16 @@ STEP 1: RECONNAISSANCE
 
 STEP 2: SCANNING
 
+
 <img width="775" height="673" alt="image" src="https://github.com/user-attachments/assets/98e56974-171b-4349-ac17-b528682aa0d2" />
+
+As the image show the http port is open, use gobuster to the port to find any hidden directory.
 
 
 
 <img width="776" height="312" alt="image" src="https://github.com/user-attachments/assets/721337d5-7abb-465f-a695-8e9072e75b09" />
+
+The scan reveals the exposed /upload directory. This allows an attacker to upload a malicious payload to a web application and accomplish remote code execution.
 
 
 
@@ -29,6 +37,12 @@ STEP 2: SCANNING
 
 
 STEP 3: GAINING ACCESS
+
+
+<img width="257" height="146" alt="image" src="https://github.com/user-attachments/assets/e259d133-92e2-477c-82f2-43d20ff97049" />
+
+The graphic indicates that it can establish a user with administrative privileges. As a result, it is risky since anybody may become an administrator for the web application, which has the greatest level of privilege in the program.
+
 
 
 <img width="786" height="275" alt="image" src="https://github.com/user-attachments/assets/e88ce71f-f2fe-4027-a3e5-ee86677a0a4f" />
@@ -47,10 +61,20 @@ STEP 3: GAINING ACCESS
 
 
 
-STEP 4: MAINTAINING ACCESS
+
+<img width="1177" height="375" alt="image" src="https://github.com/user-attachments/assets/589b70db-fdc5-4cde-b218-7a8ce64019cd" />
+
+Use the upload vulnerability to upload a suspicious PHP file into the web application. In this situation, utilize command injection using a web shell.
+
+
 
 
 <img width="771" height="106" alt="image" src="https://github.com/user-attachments/assets/217dbb0d-ba5c-4ef4-bc16-aae0753b868a" />
+
+
+
+STEP 4: MAINTAINING ACCESS
+
 
 
 <img width="777" height="86" alt="image" src="https://github.com/user-attachments/assets/4ffe724d-bcda-4e55-9aec-42d91fbb4842" />
@@ -58,6 +82,8 @@ STEP 4: MAINTAINING ACCESS
 
 
 STEP 5 : PRIVILEGE ESCALATION
+
+Obtain the greatest privilege and locate the flag.
 
 <img width="773" height="226" alt="image" src="https://github.com/user-attachments/assets/c828dec6-cbd4-4637-a9bc-15169d8470f0" />
 
