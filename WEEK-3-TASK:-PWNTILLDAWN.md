@@ -7,6 +7,31 @@ STEP 1: RECONNAISSANCE
 <img width="778" height="306" alt="image" src="https://github.com/user-attachments/assets/fb42e8a7-ce8e-464c-b03d-166ad76079dc" />
 
 
+<img width="776" height="241" alt="image" src="https://github.com/user-attachments/assets/559c754b-8e2c-4597-8446-666ec4a23b94" />
+
+
+
+STEP 2: SCANNING
+
+<img width="775" height="673" alt="image" src="https://github.com/user-attachments/assets/98e56974-171b-4349-ac17-b528682aa0d2" />
+
+
+
+<img width="776" height="312" alt="image" src="https://github.com/user-attachments/assets/721337d5-7abb-465f-a695-8e9072e75b09" />
+
+
+
+<img width="775" height="297" alt="image" src="https://github.com/user-attachments/assets/fc8456b9-81c4-4b5d-9398-8930f9d04063" />
+
+
+<img width="777" height="315" alt="image" src="https://github.com/user-attachments/assets/096b9574-37f9-487d-ad82-a374e334135f" />
+
+
+
+STEP 3: GAINING ACCESS
+
+
+
 
 
 
