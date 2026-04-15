@@ -51,6 +51,7 @@ The graphic indicates that it can establish a user with administrative privilege
 
 <img width="792" height="332" alt="image" src="https://github.com/user-attachments/assets/157428e7-97b0-4db2-a588-257e56fcb585" />
 
+We add a test user
 
 
 <img width="817" height="246" alt="image" src="https://github.com/user-attachments/assets/97abf9a0-f5b4-4393-a1b2-28685029d6d5" />
